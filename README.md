@@ -17,3 +17,7 @@ hugo
 ```
 
 The generated site is written to `public/`. The site title and deployment URL can be changed in `hugo.toml`.
+
+## Plan
+
+- [] Use Petite-Vue or similar for limited interaction, such as light box view of images.
