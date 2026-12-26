@@ -26,7 +26,54 @@ anchors:
 
 ## Collected magic items
 
-Collected magic items
+### Official items
+
+- [Portable hole](https://www.dndbeyond.com/magic-items/4699-portable-hole)
+- [Sending Stones](https://www.dndbeyond.com/magic-items/9180147-sending-stones)
+- [Hag Eye](https://www.dndbeyond.com/magic-items/9228705-hag-eye)
+- [Rope of Mending](https://www.dndbeyond.com/magic-items/9228990-rope-of-mending) 🔒
+- [Driftglobe](https://www.dndbeyond.com/magic-items/9228521-driftglobe) 🔒
+- [Weapon of Warning](https://www.dndbeyond.com/magic-items/9229199-weapon-of-warning) 🔒
+
+### Consumables
+
+- [+2 ammunition](https://www.dndbeyond.com/magic-items/5410-ammunition-2)
+- [Potion of Mind Reading](https://www.dndbeyond.com/magic-items/4711-potion-of-mind-reading)
+- [Potion of Healing](https://www.dndbeyond.com/magic-items/8960641-potion-of-healing)
+- Spell scroll of [Primal Savagery](https://www.dndbeyond.com/spells/14558-primal-savagery) 🔒
+- Spell scroll of [Jump](https://www.dndbeyond.com/spells/2618991-jump)
+- https://www.dndbeyond.com/magic-items/9228522-dust-of-disappearance
+- [Alchemist’s Fire](https://www.dndbeyond.com/equipment/504-alchemists-fire)
+- 9th Life potion: You gain the effects of the [_enhance ability (dexterity)_](https://www.dndbeyond.com/spells/2619165-enhance-ability) spell.
+- Royal Jelly potion: You are invigorated by the potion and are affected by an [_aid_ spell](https://www.dndbeyond.com/spells/2618845-aid) cast at a 3rd level (10 HP increase for 8 hours for the drinker only).
+
+🔒 - Indicates you need to be logged in to view the item on D&D Beyond
+
+### Griffon’s Saddlebag items
+
+![Card_TeaWeird.jpeg](magic-items/Card_TeaWeird.jpeg)
+
+![Card_StaffOfTheVineyard.jpeg](magic-items/Card_StaffOfTheVineyard.jpeg)
+
+![Card_BlowfishArmor.jpeg](magic-items/Card_BlowfishArmor.jpeg)
+
+![Card_DrownersPearl.jpeg](magic-items/Card_DrownersPearl.jpeg)
+
+![Card_FanfareAmmunition.jpeg](magic-items/Card_FanfareAmmunition.jpeg)
+
+![Card_SentryCandle.jpeg](magic-items/Card_SentryCandle.jpeg)
+
+![Card_BookOfInstantCopying.jpeg](magic-items/Card_BookOfInstantCopying.jpeg)
+
+![Card_GriffonCoinpouch.jpeg](magic-items/Card_GriffonCoinpouch.jpeg)
+
+![Card_IllusionistsGambit.jpeg](magic-items/Card_IllusionistsGambit.jpeg)
+
+![Card_BagOfForgingCoals.jpeg](magic-items/Card_BagOfForgingCoals.jpeg)
+
+![Card_MageArrow.jpg](magic-items/Card_MageArrow.jpg)
+
+![dragon-plushie.jpg](magic-items/dragon-plushie.jpg)
 
 ## Lore
 
