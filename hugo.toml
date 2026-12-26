@@ -1,0 +1,7 @@
+baseURL = "https://abea.github.io/"
+locale = "en-US"
+title = "Alex Bea"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "A personal homepage."
