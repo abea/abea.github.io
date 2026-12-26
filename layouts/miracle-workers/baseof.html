@@ -5,14 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ .Title }} | {{ .Site.Title }}</title>
     {{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+    {{ partial "theme-script.html" . }}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Skranji&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
   </head>
   <body>
-    {{ with .Params.anchors }}
-      <header class="site-header site-header--sticky">
+    <header class="site-header site-header--sticky">
+      {{ with .Params.anchors }}
         <nav class="page-anchors" aria-label="Page sections">
           <ul>
             {{ range . }}
@@ -20,8 +21,9 @@
             {{ end }}
           </ul>
         </nav>
-      </header>
-    {{ end }}
+      {{ end }}
+      {{ partial "theme-toggle.html" . }}
+    </header>
 
     <main>
       {{ block "main" . }}{{ end }}

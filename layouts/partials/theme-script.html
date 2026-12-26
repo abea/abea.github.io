@@ -1,0 +1,57 @@
+<script>
+  (function () {
+    var root = document.documentElement;
+    var storageKey = 'theme';
+
+    function getStoredTheme() {
+      try {
+        return localStorage.getItem(storageKey);
+      } catch (error) {
+        return null;
+      }
+    }
+
+    var savedTheme = getStoredTheme();
+    if (savedTheme === 'light' || savedTheme === 'dark') {
+      root.setAttribute('data-theme', savedTheme);
+    }
+
+    function systemTheme() {
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        ? 'dark'
+        : 'light';
+    }
+
+    function currentTheme() {
+      var theme = root.getAttribute('data-theme') || getStoredTheme();
+      return theme === 'light' || theme === 'dark' ? theme : systemTheme();
+    }
+
+    function updateToggles() {
+      var isDark = currentTheme() === 'dark';
+      document.querySelectorAll('.theme-toggle').forEach(function (toggle) {
+        toggle.setAttribute('aria-checked', isDark ? 'true' : 'false');
+      });
+    }
+
+    function initializeToggles() {
+      document.querySelectorAll('.theme-toggle').forEach(function (toggle) {
+        toggle.addEventListener('click', function () {
+          var nextTheme = currentTheme() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', nextTheme);
+          try {
+            localStorage.setItem(storageKey, nextTheme);
+          } catch (error) {}
+          updateToggles();
+        });
+      });
+      updateToggles();
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initializeToggles);
+    } else {
+      initializeToggles();
+    }
+  })();
+</script>

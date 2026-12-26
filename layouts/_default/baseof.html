@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
     {{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+    {{ partial "theme-script.html" . }}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Skranji&amp;display=swap" rel="stylesheet">
@@ -16,6 +17,7 @@
       <!--<nav aria-label="Main navigation">
         <a href="{{ "/" | relURL }}">Home</a>
       </nav>-->
+      {{ partial "theme-toggle.html" . }}
     </header>
 
     <main>
