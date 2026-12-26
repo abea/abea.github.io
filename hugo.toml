@@ -5,3 +5,7 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   description = "A personal homepage."
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
